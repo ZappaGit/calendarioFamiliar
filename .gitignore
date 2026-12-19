@@ -1,0 +1,5 @@
+/target
+.env
+
+# Prompts de implementación por fase: no son documentación del proyecto
+/docs/fases/
